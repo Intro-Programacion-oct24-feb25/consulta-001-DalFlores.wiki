@@ -21,4 +21,4 @@ Docker utiliza características de aislamiento de recursos del kernel Linux, tal
 
 Docker es una herramienta que puede empaquetar una aplicación y sus dependencias en un contenedor virtual el cual se puede ejecutar en cualquier servidor Linux. Esto nos ayuda a permitir la flexibilidad y portabilidad donde la aplicación se puede ejecutar, ya sea en una instalación físicas, en una nube pública, en una nube privada, etc.
 
-En otras palabras** Docker** es una plataforma que nos facilita la creación y ejecución de aplicaciones mediante contenedores, que son entornos aislados y portátiles. Permite empaquetar el software con todas sus dependencias para que funcione de manera consistente en diferentes sistemas.
+En otras palabras **Docker** es una plataforma que nos facilita la creación y ejecución de aplicaciones mediante contenedores, que son entornos aislados y portátiles. Permite empaquetar el software con todas sus dependencias para que funcione de manera consistente en diferentes sistemas.
